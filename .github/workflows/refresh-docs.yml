@@ -28,7 +28,7 @@ jobs:
           pip install ".[dev]"
           python -m pytest -q
       - name: Open a pull request if the docs changed
-        uses: peter-evans/create-pull-request@v7
+        uses: peter-evans/create-pull-request@v8
         with:
           branch: chore/refresh-docs
           delete-branch: true
